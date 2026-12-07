@@ -4,138 +4,388 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My AI Projects Portfolio</title>
+
+<title>Bhoomi Desai | AI Projects Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
 <style>
-* { box-sizing: border-box; }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f6fb;
-  color: #20243a;
+    font-family: 'DM Sans', sans-serif;
+    background: #faf9ff;
+    color: #29243b;
+    line-height: 1.7;
 }
-header {
-  background: #172554;
-  color: white;
-  text-align: center;
-  padding: 65px 20px;
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 9%;
+    background: #ffffff;
+    box-shadow: 0 2px 15px rgba(80, 55, 120, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
-header h1 { font-size: 38px; margin: 0 0 15px; }
-header p { font-size: 17px; }
+
+.logo {
+    font-size: 23px;
+    font-weight: 700;
+    color: #7854b8;
+}
+
+nav a {
+    text-decoration: none;
+    color: #514765;
+    margin-left: 25px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #966bd4;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px 90px;
+    background: linear-gradient(135deg, #eee5ff, #ffffff, #f3edff);
+}
+
+.hero .tag {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 30px;
+    background: #e6d9fa;
+    color: #7549ad;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 62px);
+    color: #392957;
+    margin-bottom: 16px;
+}
+
+.hero h1 span {
+    color: #9167c9;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #6b6379;
+    font-size: 17px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 28px;
+    background: #8962c5;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #68449f;
+    transform: translateY(-3px);
+}
+
 .container {
-  max-width: 1050px;
-  margin: 40px auto;
-  padding: 0 20px;
+    max-width: 1120px;
+    margin: auto;
+    padding: 75px 25px;
 }
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #392957;
+}
+
+.section-heading p {
+    color: #777087;
+    margin-top: 8px;
+}
+
+.about-box {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(90, 65, 130, 0.07);
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-box p {
+    color: #696276;
+    font-size: 16px;
+}
+
 .projects {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 22px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
 }
+
 .card {
-  background: white;
-  padding: 25px;
-  border-radius: 13px;
-  box-shadow: 0 4px 15px #00000010;
+    background: white;
+    padding: 30px;
+    border: 1px solid #eee6fa;
+    border-radius: 18px;
+    box-shadow: 0 5px 22px rgba(90, 65, 130, 0.06);
+    transition: 0.3s;
 }
-.card h2 { font-size: 21px; }
-.card p { line-height: 1.6; color: #555; }
-a {
-  display: inline-block;
-  background: #2563eb;
-  color: white;
-  padding: 11px 16px;
-  border-radius: 7px;
-  text-decoration: none;
-  margin-top: 10px;
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(110, 75, 160, 0.13);
 }
-section { margin-bottom: 35px; }
+
+.number {
+    color: #9b79ce;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.card h3 {
+    font-size: 21px;
+    color: #44315f;
+    margin: 12px 0;
+}
+
+.card p {
+    color: #777087;
+    font-size: 15px;
+    min-height: 75px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 10px 21px;
+    background: #eee5fb;
+    color: #7049a7;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background: #8962c5;
+    color: white;
+}
+
+.skills {
+    background: #f0e9fc;
+    border-radius: 20px;
+    padding: 40px 25px;
+    text-align: center;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 22px;
+}
+
+.skill-list span {
+    background: white;
+    color: #7453a5;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
 footer {
-  text-align: center;
-  padding: 25px;
-  background: #172554;
-  color: white;
+    background: #392957;
+    color: #eee5fb;
+    text-align: center;
+    padding: 30px 15px;
+    font-size: 14px;
+}
+
+footer strong {
+    color: white;
+}
+
+@media (max-width: 700px) {
+    nav {
+        padding: 16px 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 75px 20px;
+    }
+
+    .container {
+        padding: 55px 20px;
+    }
+
+    .card p {
+        min-height: auto;
+    }
 }
 </style>
 </head>
+
 <body>
 
-<header>
-  <h1>My AI Projects Portfolio</h1>
-  <p>Four Projects in Artificial Intelligence and Workflow Automation</p>
-  <p>Created by Bhoomi</p>
+<nav>
+    <div class="logo">Bhoomi Desai.</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="tag">MY DIGITAL PORTFOLIO</div>
+
+    <h1>Hello, I'm <span>Bhoomi Desai</span></h1>
+
+    <p>
+        Welcome to my portfolio! I explore Artificial Intelligence,
+        data analysis and workflow automation through practical
+        projects that turn ideas into useful solutions.
+    </p>
+
+    <a href="#projects" class="hero-btn">Explore My Projects ↓</a>
 </header>
 
-<div class="container">
-  <section>
-    <h2>About My Portfolio</h2>
-    <p>
-      This portfolio presents four practical projects involving
-      AI applications, data analysis, research generation and
-      workflow automation. Each project includes its source code,
-      screenshots, documentation and testing evidence.
-    </p>
-  </section>
+<main>
 
-  <section>
-    <h2>My Four Projects</h2>
+<section class="container" id="about">
+    <div class="section-heading">
+        <h2>About Me</h2>
+        <p>A little introduction</p>
+    </div>
+
+    <div class="about-box">
+        <p>
+            I am Bhoomi Desai, and this portfolio showcases four
+            practical projects developed in Artificial Intelligence
+            and workflow automation. These projects demonstrate
+            my work with question answering, customer review analysis,
+            research brief generation and inventory data validation.
+            Each project includes its source code, documentation,
+            screenshots and available testing evidence.
+        </p>
+    </div>
+</section>
+
+<section class="container" id="projects">
+    <div class="section-heading">
+        <h2>My Featured Projects</h2>
+        <p>Explore the work I've created</p>
+    </div>
+
     <div class="projects">
 
-      <div class="card">
-        <h2>01. Campus FAQ Agent</h2>
-        <p>
-          A question-answering application that helps users
-          find information from department FAQs.
-        </p>
-        <a href="https://github.com/bhoomid-blip/campus-faq-agent" target="_blank">View Project</a>
-      </div>
+        <div class="card">
+            <div class="number">PROJECT 01</div>
+            <h3>Campus FAQ Agent</h3>
+            <p>
+                A question-answering application that helps users
+                find useful information from department FAQs
+                quickly and easily.
+            </p>
+            <a href="https://github.com/bhoomid-blip/campus-faq-agent"
+               target="_blank" rel="noopener noreferrer">
+               View Source Code ↗
+            </a>
+        </div>
 
-      <div class="card">
-        <h2>02. Review Summariser Agent</h2>
-        <p>
-          Analyses customer reviews, identifies sentiment
-          and summarises common themes.
-        </p>
-        <a href="https://github.com/bhoomid-blip/review-summariser-agent" target="_blank">View Project</a>
-      </div>
+        <div class="card">
+            <div class="number">PROJECT 02</div>
+            <h3>Review Summariser Agent</h3>
+            <p>
+                Analyses customer reviews, identifies sentiment
+                and summarises common themes to make feedback
+                easier to understand.
+            </p>
+            <a href="https://github.com/bhoomid-blip/review-summariser-agent"
+               target="_blank" rel="noopener noreferrer">
+               View Source Code ↗
+            </a>
+        </div>
 
-      <div class="card">
-        <h2>03. Research Brief Generator</h2>
-        <p>
-          Creates structured research briefs and downloadable
-          PDF reports with source information.
-        </p>
-        <a href="https://github.com/bhoomid-blip/research-brief-generator" target="_blank">View Project</a>
-      </div>
+        <div class="card">
+            <div class="number">PROJECT 03</div>
+            <h3>Research Brief Generator</h3>
+            <p>
+                Creates structured research briefs and downloadable
+                PDF reports with recorded source information.
+            </p>
+            <a href="https://github.com/bhoomid-blip/research-brief-generator"
+               target="_blank" rel="noopener noreferrer">
+               View Source Code ↗
+            </a>
+        </div>
 
-      <div class="card">
-        <h2>04. Workflow Automation Agent</h2>
-        <p>
-          Processes inventory data and identifies
-          data quality issues through validation.
-        </p>
-        <a href="https://github.com/bhoomid-blip/workflow-automation-agent" target="_blank">View Project</a>
-      </div>
+        <div class="card">
+            <div class="number">PROJECT 04</div>
+            <h3>Workflow Automation Agent</h3>
+            <p>
+                Processes inventory data and identifies data quality
+                issues through automated validation checks.
+            </p>
+            <a href="https://github.com/bhoomid-blip/workflow-automation-agent"
+               target="_blank" rel="noopener noreferrer">
+               View Source Code ↗
+            </a>
+        </div>
 
     </div>
-  </section>
+</section>
 
-  <section>
-    <h2>Responsible Use</h2>
-    <p>
-      Sample data is used for demonstrations. External sources
-      should be cited, and important outputs should be checked
-      by a human before use.
-    </p>
-  </section>
 
-  <section>
-    <h2>Demonstration Videos</h2>
-    <p>Video demonstrations will be added here.</p>
-  </section>
-</div>
+
+</main>
 
 <footer>
-  <p>AI Projects Portfolio | Bhoomi | 2026</p>
+    <p>Designed & Developed by <strong>Bhoomi Desai</strong></p>
+    <p>AI & Workflow Automation Project Portfolio | 2026</p>
 </footer>
 
 </body>
